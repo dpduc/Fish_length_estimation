@@ -1,0 +1,15 @@
+# Data
+path: /content/gdrive/MyDrive/Colab Notebooks/FishKeypointsCoco/Length estimation/data/fish_skeleton_yolo
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+
+# Keypoints
+kpt_shape: [7, 3]
+flip_idx: [0, 1, 2, 3, 4, 5, 6]
+
+
+# Classes
+nc: 1
+names: ['fish']
